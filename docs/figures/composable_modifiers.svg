@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="695" viewBox="0 85 1160 695" role="img" aria-labelledby="title desc">
+<title id="title">HistFactory v2 model schema</title>
+<desc id="desc">Field-level diagram of the prototype JSON. The root has version, measurement and channels fields. Each channel contains samples. Each sample may have many rate modifiers and at most one joint shape modifier. Measurement constraints and sample modifiers can refer to the same parameter by name.</desc>
+<style>
+text {font-family:Arial, Helvetica, sans-serif; fill:#183747}
+.node {font-size:19px;font-weight:bold;fill:white}
+.key, .example {font-family:Menlo,Consolas,monospace;font-size:15px}
+.example {fill:#663f77} .type {font-size:15px;fill:#4e6571}
+.note {font-size:16px} .legend {font-size:14px;fill:#475a65}
+g > rect {fill-opacity:.65}
+g > path[fill] {fill-opacity:.86}
+.link {stroke:#486575;stroke-width:1.8;fill:none;stroke-linejoin:round;marker-end:url(#arr)}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#486575"/></marker></defs>
+<text x="1132" y="112" class="legend" text-anchor="end">[]  array     ·     B  bins     ·     K  shape parameters</text>
+<path d="M266 231H296V153H325" class="link"/>
+<path d="M146 281V408" class="link"/>
+<path d="M660 333H675V153H694" class="link"/>
+<path d="M266 577H299V431H325" class="link"/>
+<path d="M660 577H686V334H713" class="link"/>
+<path d="M660 611H702V559H713" class="link"/>
+<g aria-label="Model document"><rect x="28" y="132" width="238" height="149" rx="4" fill="#fcfdfe" stroke="#9aafba"/><path d="M28 136q0 -4 4 -4h230q4 0 4 4v38h-238Z" fill="#254b60"/>
+<text x="42" y="160" class="node" >Model document</text>
+<text x="42" y="198" class="key" >version</text>
+<text x="252" y="198" class="type" text-anchor="end">string</text>
+<path d="M29 209h236" stroke="#e2e8eb"/>
+<text x="42" y="232" class="key" >measurement</text>
+<text x="252" y="232" class="type" text-anchor="end">object</text>
+<path d="M29 243h236" stroke="#e2e8eb"/>
+<text x="42" y="266" class="key" >channels</text>
+<text x="252" y="266" class="type" text-anchor="end">object[]</text>
+</g>
+<g aria-label="Measurement"><rect x="327" y="132" width="333" height="251" rx="4" fill="#fcfdfe" stroke="#9aafba"/><path d="M327 136q0 -4 4 -4h325q4 0 4 4v38h-333Z" fill="#254b60"/>
+<text x="341" y="160" class="node" >Measurement</text>
+<text x="341" y="198" class="key" >name</text>
+<text x="646" y="198" class="type" text-anchor="end">string</text>
+<path d="M328 209h331" stroke="#e2e8eb"/>
+<text x="341" y="232" class="key" >lumi</text>
+<text x="646" y="232" class="type" text-anchor="end">number</text>
+<path d="M328 243h331" stroke="#e2e8eb"/>
+<text x="341" y="266" class="key" >lumi_rel_err</text>
+<text x="646" y="266" class="type" text-anchor="end">number</text>
+<path d="M328 277h331" stroke="#e2e8eb"/>
+<text x="341" y="300" class="key" >poi</text>
+<text x="646" y="300" class="type" text-anchor="end">string[]</text>
+<path d="M328 311h331" stroke="#e2e8eb"/>
+<text x="341" y="334" class="key" >constraints</text>
+<text x="646" y="334" class="type" text-anchor="end">object[]</text>
+<path d="M328 345h331" stroke="#e2e8eb"/>
+<text x="341" y="368" class="key" >epistemic_likelihood</text>
+<text x="646" y="368" class="type" text-anchor="end">object</text>
+</g>
+<g aria-label="Constraint"><rect x="696" y="132" width="436" height="149" rx="4" fill="#fcfdfe" stroke="#9aafba"/><path d="M696 136q0 -4 4 -4h428q4 0 4 4v38h-436Z" fill="#625273"/>
+<text x="710" y="160" class="node" >Constraint</text>
+<text x="710" y="198" class="key" >name</text>
+<text x="1118" y="198" class="example" text-anchor="end">&quot;jes&quot;</text>
+<path d="M697 209h434" stroke="#e2e8eb"/>
+<text x="710" y="232" class="key" >type</text>
+<text x="1118" y="232" class="example" text-anchor="end">&quot;Gaussian&quot;</text>
+<path d="M697 243h434" stroke="#e2e8eb"/>
+<text x="710" y="266" class="key" >sigma</text>
+<text x="1118" y="266" class="type" text-anchor="end">number</text>
+</g>
+<g aria-label="Channel"><rect x="28" y="410" width="238" height="183" rx="4" fill="#fcfdfe" stroke="#9aafba"/><path d="M28 414q0 -4 4 -4h230q4 0 4 4v38h-238Z" fill="#254b60"/>
+<text x="42" y="438" class="node" >Channel</text>
+<text x="42" y="476" class="key" >name</text>
+<text x="252" y="476" class="type" text-anchor="end">string</text>
+<path d="M29 487h236" stroke="#e2e8eb"/>
+<text x="42" y="510" class="key" >bin_edges</text>
+<text x="252" y="510" class="type" text-anchor="end">B + 1 values</text>
+<path d="M29 521h236" stroke="#e2e8eb"/>
+<text x="42" y="544" class="key" >observed</text>
+<text x="252" y="544" class="type" text-anchor="end">B counts</text>
+<path d="M29 555h236" stroke="#e2e8eb"/>
+<text x="42" y="578" class="key" >samples</text>
+<text x="252" y="578" class="type" text-anchor="end">object[]</text>
+</g>
+<g aria-label="Sample"><rect x="327" y="410" width="333" height="217" rx="4" fill="#fcfdfe" stroke="#9aafba"/><path d="M327 414q0 -4 4 -4h325q4 0 4 4v38h-333Z" fill="#254b60"/>
+<text x="341" y="438" class="node" >Sample</text>
+<text x="341" y="476" class="key" >name</text>
+<text x="646" y="476" class="type" text-anchor="end">string</text>
+<path d="M328 487h331" stroke="#e2e8eb"/>
+<text x="341" y="510" class="key" >nominal</text>
+<text x="646" y="510" class="type" text-anchor="end">B yields</text>
+<path d="M328 521h331" stroke="#e2e8eb"/>
+<text x="341" y="544" class="key" >normalize_by_theory</text>
+<text x="646" y="544" class="type" text-anchor="end">boolean</text>
+<path d="M328 555h331" stroke="#e2e8eb"/>
+<text x="341" y="578" class="key" >norm_modifiers</text>
+<text x="646" y="578" class="type" text-anchor="end">object[]</text>
+<path d="M328 589h331" stroke="#e2e8eb"/>
+<text x="341" y="612" class="key" >shape_modifier</text>
+<text x="646" y="612" class="type" text-anchor="end">object · 0 or 1</text>
+</g>
+<g aria-label="Rate modifier"><rect x="715" y="313" width="417" height="149" rx="4" fill="#fcfdfe" stroke="#9aafba"/><path d="M715 317q0 -4 4 -4h409q4 0 4 4v38h-417Z" fill="#91502c"/>
+<text x="729" y="341" class="node" >Rate modifier</text>
+<text x="729" y="379" class="key" >type</text>
+<text x="1118" y="379" class="example" text-anchor="end">&quot;C2NormEffect&quot;</text>
+<path d="M716 390h415" stroke="#e2e8eb"/>
+<text x="729" y="413" class="key" >parameter</text>
+<text x="1118" y="413" class="example" text-anchor="end">&quot;jes&quot;</text>
+<path d="M716 424h415" stroke="#e2e8eb"/>
+<text x="729" y="447" class="key" >up, down</text>
+<text x="1118" y="447" class="type" text-anchor="end">rate factors</text>
+</g>
+<g aria-label="Joint shape modifier"><rect x="715" y="538" width="417" height="217" rx="4" fill="#fcfdfe" stroke="#9aafba"/><path d="M715 542q0 -4 4 -4h409q4 0 4 4v38h-417Z" fill="#21665e"/>
+<text x="729" y="566" class="node" >Joint shape modifier</text>
+<text x="729" y="604" class="key" >type</text>
+<text x="1118" y="604" class="example" text-anchor="end">&quot;GeodesicMultiShapeModifier&quot;</text>
+<path d="M716 615h415" stroke="#e2e8eb"/>
+<text x="729" y="638" class="key" >parameters</text>
+<text x="1118" y="638" class="example" text-anchor="end">[&quot;jes&quot;, &quot;jer&quot;]</text>
+<path d="M716 649h415" stroke="#e2e8eb"/>
+<text x="729" y="672" class="key" >blend</text>
+<text x="1118" y="672" class="example" text-anchor="end">&quot;c2&quot;</text>
+<path d="M716 683h415" stroke="#e2e8eb"/>
+<text x="729" y="706" class="key" >up_templates</text>
+<text x="1118" y="706" class="type" text-anchor="end">K × B yields</text>
+<path d="M716 717h415" stroke="#e2e8eb"/>
+<text x="729" y="740" class="key" >down_templates</text>
+<text x="1118" y="740" class="type" text-anchor="end">K × B yields</text>
+</g>
+<text x="28" y="676" class="node" style="fill:#625273">Parameter sharing</text>
+<text x="28" y="706" class="note" >The name &quot;jes&quot; links one measurement constraint to both modifier objects.</text>
+<text x="28" y="732" class="note" >Each shape parameter indexes one up/down template pair in the geodesic model.</text>
+</svg>

@@ -17,7 +17,7 @@ In this work, we compare this original algorithm with a modified one, where the 
 Key formulae that make this possible:
 
 1. Gnomonic projection generalized to Hilbert-space representation:
-   
+
   $$g\left(\sqrt{p(\alpha)}\right) = \frac{\sqrt{p(\alpha)}}{\langle \sqrt{p(\alpha_0)}, \sqrt{p(\alpha)}\rangle} - \sqrt{p(\alpha_0)}$$
 
   where we subtract $\sqrt{p(\alpha_0)}$ so the base point maps to zero and we move to a representation with vectors projected onto the tangent space. This is equivalent to the Gnomonic projection formula in original Ambient Fisher when the Euclidean embedded $\sqrt{p(\alpha_0)}$ is chosen to be at the south pole of the embedding sphere, giving $\langle \sqrt{p(\alpha_0)}, \sqrt{p(\alpha)}\rangle$ equal to the last coordinate (-z in 3D Euclidean embedding for example).
@@ -37,5 +37,3 @@ $$d_\text{FR}(p(x\mid \nu_1), p(x\mid \nu_1)) = 2 \cdot  \Big| \sqrt{\nu_1} - \s
 The key observation is that the FR metric for a Poisson family becomes Euclidean in the $\sqrt{\nu}$ space (ignoring the factor of two, which is just a constant scaling of the geometry. This means the gnomonic projection step is unnecessary and instead we interpolate along Poisson FR geodesics, which are linear in $\sqrt{\nu}$.
 
 ## Gaussian Process Regression
-
-

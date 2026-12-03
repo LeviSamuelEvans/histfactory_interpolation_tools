@@ -1,2 +1,10 @@
 *__pycache__*
 *.ipynb_checkpoints*
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+.notes/*
+.info/*
+docs/self/*
+
+examples-dev/*

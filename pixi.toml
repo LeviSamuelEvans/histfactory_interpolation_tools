@@ -1,0 +1,22 @@
+[workspace]
+authors = [""]
+channels = ["conda-forge"]
+name = "histfactory_interpolation_tools"
+platforms = ["osx-arm64","linux-64"]
+version = "0.1.0"
+
+[tasks]
+kernel = "python -m ipykernel install --user --name histfactory_interpolation_tools --display-name \"HistFactory Interpolation Tools\""
+
+[dependencies]
+jax = ">=0.10.2"
+jaxtyping = ">=0.3.11"
+gpjax = ">=0.12.2"
+matplotlib = ">=3.10.8,<4"
+ipykernel = ">=7.4.0,<8"
+pandas = ">=3.0.0,<4"
+ruff = ">=0.17.6,<0.18"
+iminuit = ">=2.33.0,<3"
+
+[pypi-dependencies]
+evermore = ">=0.4.2, <0.5"
